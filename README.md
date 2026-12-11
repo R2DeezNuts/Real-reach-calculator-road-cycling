@@ -156,4 +156,4 @@ Si el almacenamiento está bloqueado, la calculadora sigue funcionando en memori
 
 Para informar de un fallo, aporta medidas, resultado esperado, resultado observado y navegador. Lee [CONTRIBUTING.md](CONTRIBUTING.md) antes de cambiar el cálculo.
 
-El repositorio no declara actualmente una licencia de distribución. Que el código sea visible no concede por sí solo una licencia de reutilización; corresponde al autor elegirla.
+El código se distribuye bajo la [licencia MIT](LICENSE).
